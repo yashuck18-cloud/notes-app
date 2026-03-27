@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notes App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Full-Stack Notes App</h1>
+      <p>Beginner-friendly project using HTML, CSS, JavaScript, Node.js, and Express.</p>
+    </header>
+
+    <section class="form-card">
+      <h2>Add Note</h2>
+      <form id="noteForm">
+        <input type="text" id="title" placeholder="Note title" required />
+        <textarea id="content" placeholder="Write your note..." rows="5" required></textarea>
+        <button type="submit">Save Note</button>
+      </form>
+    </section>
+
+    <section>
+      <div class="notes-header">
+        <h2>Your Notes</h2>
+        <button id="refreshBtn" type="button">Refresh</button>
+      </div>
+      <div id="notesList" class="notes-grid"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
